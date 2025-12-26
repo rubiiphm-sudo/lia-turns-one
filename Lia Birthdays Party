@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Lia Turns One</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(135deg, #fde2e4, #fff1f2);
+      color: #5a3e36;
+      text-align: center;
+    }
+    .card {
+      max-width: 600px;
+      margin: 40px auto;
+      background: white;
+      border-radius: 20px;
+      padding: 30px 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    }
+    h1 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+    h2 {
+      font-weight: normal;
+      color: #c97c5d;
+      margin-top: 0;
+    }
+    .info {
+      margin: 20px 0;
+      font-size: 18px;
+      line-height: 1.8;
+    }
+    .highlight {
+      font-weight: bold;
+    }
+    .footer {
+      margin-top: 30px;
+      font-size: 14px;
+      color: #999;
+    }
+    .heart {
+      color: #e63946;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>🎂 Lia Turns One 🎂</h1>
+    <h2>A Sweet Celebration</h2>
+
+    <div class="info">
+      <p><span class="highlight">👶 Baby:</span> Lia</p>
+      <p><span class="highlight">🎉 Occasion:</span> Turning One</p>
+      <p><span class="highlight">📅 Date:</span> 03 / 02 / 2026</p>
+      <p><span class="highlight">⏰ Time:</span> 18:00 – Check-in & Welcome</p>
+      <p><span class="highlight">📍 Venue:</span><br>
+        Riverside Palace<br>
+        Bến Vân Đồn, TP. Hồ Chí Minh
+      </p>
+    </div>
+
+    <div class="info">
+      <p>We are so excited to celebrate<br>
+      our baby girl’s first birthday<br>
+      with family & loved ones 💕</p>
+    </div>
+
+    <div class="footer">
+      <p>📞 Contact:</p>
+      <p>Mom: IG <strong>@tituty_pham</strong></p>
+      <p>Dad: IG <strong>@Lowkey Lowtech 8x đời đầu</strong></p>
+      <p class="heart">♥ With love ♥</p>
+    </div>
+  </div>
+
+</body>
+</html>
